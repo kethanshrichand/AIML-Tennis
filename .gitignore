@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Training output
+runs/
+
+# Dataset
+training/tennis-ball-detection-6/
+
+# Videos
+input_videos/
+
+# Model weights
+*.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
